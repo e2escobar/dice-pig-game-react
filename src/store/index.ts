@@ -1,5 +1,9 @@
-import { createStore, applyMiddleware } from 'redux';
-import thunk from 'redux-thunk';
-import gameReducer, { State } from './reducers'
+import { configureStore } from '@reduxjs/toolkit';
+import gameReducer from './reducers'
 
-export const store = createStore(gameReducer, applyMiddleware(thunk));
+export const store = configureStore({
+  reducer: gameReducer,
+})
+
+export type RootState = ReturnType<typeof store.getState>
+export type AppDispatch = typeof store.dispatch

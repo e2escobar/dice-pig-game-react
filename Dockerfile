@@ -1,4 +1,4 @@
-FROM node:19.1.0-alpine as build
+FROM node:22-alpine AS build
 WORKDIR /usr/app
 COPY . /usr/app
 RUN npm ci
