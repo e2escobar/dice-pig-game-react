@@ -1,4 +1,3 @@
-import { Player } from '../components/Player'
 import { Action, ActionType } from './actionTypes'
 
 

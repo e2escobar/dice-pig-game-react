@@ -1,3 +1,3 @@
 import { useSelector, TypedUseSelectorHook } from 'react-redux';
-import { State } from '../store/reducers';
-export const useTypedSelector: TypedUseSelectorHook<State> = useSelector;
+import { RootState } from '../store';
+export const useTypedSelector: TypedUseSelectorHook<RootState> = useSelector;
